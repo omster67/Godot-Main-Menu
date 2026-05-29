@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cxq2q1hw0yeqk"]
+
+[ext_resource type="Script" uid="uid://jq4ylokv8rxl" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="Main Menu" type="Control" unique_id=684050028]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="ColorRect" parent="." unique_id=91489198]
+layout_mode = 0
+offset_left = -16.0
+offset_top = -165.0
+offset_right = 1152.0
+offset_bottom = 651.0
+color = Color(0, 0.1254902, 1, 1)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=822510258]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 103.0
+offset_right = 771.0
+offset_bottom = 272.0
+theme_override_font_sizes/font_size = 60
+text = "Project: Genesis
+"
+
+[node name="WelcomeLabel" type="Label" parent="." unique_id=720753587]
+layout_mode = 0
+offset_left = 324.0
+offset_top = 225.0
+offset_right = 770.0
+offset_bottom = 354.0
+theme_override_font_sizes/font_size = 45
+text = "Click Start to begin...
+"
+
+[node name="StartButton" type="Button" parent="." unique_id=17338888]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 336.0
+offset_right = 645.0
+offset_bottom = 423.0
+theme_override_font_sizes/font_size = 39
+text = "Start Game"
+
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
